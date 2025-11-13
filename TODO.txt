@@ -1,0 +1,8 @@
+SỬa mô tả của các function cho hợp lí hơn, để con LLM dễ nhận diện (Viết mô tả cho con LLM hiểu)
+Hiển thị tham số được truyền vào ở dưới (hiển thị đầy đủ)
+Sửa lại tổng số lượng hits ở trên image
+Bỏ bớt trường raw data ở hàm vẽ biểu đồ
+
+Bỏ bớt 1 số trường không cần thiết ở 2 tool còn lại (hiện tại bị lâu do json trả về quá to)
+Sửa lại cái tool get surrounding id
+

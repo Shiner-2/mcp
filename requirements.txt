@@ -1,0 +1,14 @@
+# Core dependencies
+elasticsearch>=9.1.1
+fastmcp>=2.12.3
+mcp[cli]>=1.14.1
+
+# Date/Time handling
+python-dateutil>=2.9.0.post0
+
+# HTTP requests
+requests>=2.32.5
+
+# Visualization
+matplotlib>=3.10.6
+

@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  mcp-elastic:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mcp-into-elastic
+    environment:
+      - ES_URL=${ES_URL:-http://192.168.152.139:30920}
+      - ES_USER=${ES_USER:-}
+      - ES_PASS=${ES_PASS:-}
+      - ES_TIME_FIELD=${ES_TIME_FIELD:-@timestamp}
+      - ES_DEFAULT_INDEX=${ES_DEFAULT_INDEX:-filebeat-*,logs-*,*}
+      - DEFAULT_TZ=${DEFAULT_TZ:-Asia/Bangkok}
+    # Nếu cần expose port
+    # ports:
+    #   - "8000:8000"
+    restart: unless-stopped
+    networks:
+      - mcp-network
+
+networks:
+  mcp-network:
+    driver: bridge

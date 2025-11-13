@@ -1,0 +1,14 @@
+[project]
+name = "mcp-into-elastic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "elasticsearch>=9.1.1",
+    "fastmcp>=2.12.3",
+    "matplotlib>=3.10.6",
+    "mcp[cli]>=1.14.1",
+    "python-dateutil>=2.9.0.post0",
+    "requests>=2.32.5",
+]
